@@ -1,0 +1,31 @@
+# ---- 登录态（含真实 Cookie，绝不能提交） ----
+session_cookies.json
+*.cookies.json
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# ---- uv 缓存 ----
+.uvcache/
+
+# ---- PyInstaller 产物（约 700 MB） ----
+build/
+dist/
+*.spec.bak
+
+# ---- 运行时临时目录 ----
+tmp/
+*.log
+
+# ---- 编辑器/系统 ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
